@@ -1,0 +1,7 @@
+/node_modules
+/build
+.env
+
+#system Files
+.DS_Store
+Thumbs.db
